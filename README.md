@@ -10,7 +10,7 @@
 
 ## 🧩 About Me
 
-Senior Full-Stack Engineer with 5+ years of commercial software development (8+ years of software engineering including personal & open source work) building and modernizing production systems across backend, frontend, mobile, cloud infrastructure, and DevOps.
+Senior Full-Stack Engineer with 5+ years of commercial software development building and modernizing production systems across backend, frontend, mobile, cloud infrastructure, and DevOps.
 
 Currently working at **Subjektiv.art**, where I combine hands-on engineering with technical leadership.
 
